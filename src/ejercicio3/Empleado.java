@@ -1,6 +1,6 @@
 package ejercicio3;
 
-public class Empleado {
+public abstract class Empleado {
 
     //Atributos
     protected String nombre;

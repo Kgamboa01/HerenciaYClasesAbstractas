@@ -4,7 +4,7 @@ public class MainEjercicio4 {
 
     public static void main(String[] args) {
 
-        Cuenta cuenta = new Cuenta(500);
+        Cuenta cuenta = new CuentaCorriente(500);
 
         System.out.println("CUENTA NORMAL");
         cuenta.mostrarSaldo();

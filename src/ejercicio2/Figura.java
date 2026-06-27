@@ -1,6 +1,6 @@
 package ejercicio2;
 
-public class Figura {
+public abstract class Figura {
 
     public double calcularArea() {
         return 0;

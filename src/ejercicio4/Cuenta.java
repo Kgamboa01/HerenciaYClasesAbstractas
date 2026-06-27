@@ -1,6 +1,6 @@
 package ejercicio4;
 
-public class Cuenta {
+public abstract class Cuenta {
 
     // Atributo
     protected double saldo;
